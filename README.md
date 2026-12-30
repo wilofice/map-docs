@@ -12,4 +12,4 @@ Modular Mind Map sert à organiser des idées et du travail sous plusieurs vues 
 - [Tests et limites de validation](TESTING.md)
 - [Registre de l'audit fonctionnel](AUDIT.md)
 
-La version locale utilise SQLite. Turso est optionnel pour une synchronisation configurée séparément. La documentation décrit le comportement présent dans le code ; le registre d'audit du projet source précise ce qui a été réellement exercé par des tests d'intégration.
+La version locale utilise SQLite. Turso est optionnel pour une synchronisation configurée séparément. La documentation décrit le comportement présent dans le code ; le registre d'audit précise ce qui a été réellement exercé par des tests d'intégration.
