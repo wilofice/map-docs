@@ -44,7 +44,36 @@ export default defineConfig({
         ]
       }
     ],
-    search: { provider: 'local' },
+    search: {
+      provider: 'local',
+      options: {
+        locales: {
+          root: {
+            translations: {
+              button: {
+                buttonText: 'Rechercher',
+                buttonAriaLabel: 'Rechercher dans la documentation'
+              },
+              modal: {
+                displayDetails: 'Afficher les détails',
+                resetButtonTitle: 'Effacer la recherche',
+                backButtonTitle: 'Fermer la recherche',
+                noResultsText: 'Aucun résultat',
+                footer: {
+                  selectText: 'Sélectionner',
+                  selectKeyAriaLabel: 'Entrée',
+                  navigateText: 'Naviguer',
+                  navigateUpKeyAriaLabel: 'Flèche haut',
+                  navigateDownKeyAriaLabel: 'Flèche bas',
+                  closeText: 'Fermer',
+                  closeKeyAriaLabel: 'Échap'
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     outline: { label: 'Sur cette page' },
     docFooter: { prev: 'Précédent', next: 'Suivant' },
     returnToTopLabel: 'Retour en haut',

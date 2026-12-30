@@ -1,0 +1,104 @@
+:root {
+  --vp-font-family-base: 'Aptos', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+  --vp-font-family-mono: 'Cascadia Code', 'SFMono-Regular', Consolas, monospace;
+  --vp-c-brand-1: #087f75;
+  --vp-c-brand-2: #0a6d67;
+  --vp-c-brand-3: #095e5b;
+  --vp-c-brand-soft: rgba(8, 127, 117, 0.1);
+  --vp-c-bg: #f9fbfc;
+  --vp-c-bg-soft: #f0f5f6;
+  --vp-c-bg-alt: #eaf1f3;
+  --vp-c-border: #d7e3e6;
+  --vp-c-divider: #e1eaec;
+  --vp-home-hero-name-color: transparent;
+  --vp-home-hero-name-background: linear-gradient(120deg, #087f75 5%, #17639b 92%);
+  --vp-home-hero-image-background-image: radial-gradient(circle, #a4e1d8 0%, transparent 68%);
+}
+
+.dark {
+  --vp-c-brand-1: #63d8c6;
+  --vp-c-brand-2: #43bdaa;
+  --vp-c-brand-3: #26a691;
+  --vp-c-brand-soft: rgba(99, 216, 198, 0.13);
+  --vp-c-bg: #10191e;
+  --vp-c-bg-soft: #18262b;
+  --vp-c-bg-alt: #142126;
+  --vp-c-border: #2b4248;
+  --vp-c-divider: #263a40;
+  --vp-home-hero-name-background: linear-gradient(120deg, #83e6d5 5%, #8abff4 92%);
+}
+
+.VPHome {
+  background:
+    radial-gradient(ellipse 42rem 26rem at 88% 4%, rgba(52, 164, 157, 0.1), transparent 70%),
+    radial-gradient(ellipse 32rem 24rem at 4% 28%, rgba(44, 118, 175, 0.07), transparent 70%);
+}
+
+.VPHomeHero .name,
+.VPHomeHero .text {
+  letter-spacing: -0.035em;
+}
+
+.VPHomeHero .tagline {
+  max-width: 39rem;
+  line-height: 1.65;
+}
+
+.VPFeature {
+  border: 1px solid var(--vp-c-border) !important;
+  border-radius: 18px !important;
+  background: var(--vp-c-bg-soft) !important;
+  box-shadow: 0 12px 34px rgba(17, 47, 55, 0.035);
+  transition: border-color 150ms ease, transform 150ms ease;
+}
+
+.VPFeature:hover {
+  border-color: var(--vp-c-brand-2) !important;
+  transform: translateY(-2px);
+}
+
+.VPFeature .icon {
+  border-radius: 12px;
+}
+
+.vp-doc h1,
+.vp-doc h2,
+.vp-doc h3 {
+  letter-spacing: -0.025em;
+}
+
+.vp-doc h1 {
+  font-weight: 750;
+}
+
+.vp-doc a {
+  text-underline-offset: 3px;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid var(--vp-c-brand-1);
+  outline-offset: 3px;
+}
+
+@media (max-width: 640px) {
+  .VPHomeHero .text {
+    font-size: clamp(2.1rem, 11vw, 3.2rem);
+    line-height: 1.12;
+  }
+
+  .VPFeature {
+    border-radius: 14px !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .VPFeature {
+    transition: none;
+  }
+
+  .VPFeature:hover {
+    transform: none;
+  }
+}

@@ -14,17 +14,17 @@
 
 **Files:** `package.json`, `package-lock.json`, `.vitepress/config.mts`, `.gitignore`, `index.md`.
 
-- [ ] Add npm scripts for local development, build and preview with VitePress 1.6.4.
-- [ ] Configure French labels, `/map-docs/` base, local search, top navigation and sidebar links to the eight Markdown pages.
-- [ ] Write the landing page with a short product explanation and links to installation, guide and audit.
-- [ ] Ignore generated build and dependency directories; install dependencies.
-- [ ] Run `npm run docs:build` and inspect generated pages and links; commit the working structure.
+- [x] Add npm scripts for local development, build and preview with VitePress 1.6.4.
+- [x] Configure French labels, `/map-docs/` base, local search, top navigation and sidebar links to the eight Markdown pages.
+- [x] Write the landing page with a short product explanation and links to installation, guide and audit.
+- [x] Ignore generated build and dependency directories; install dependencies.
+- [x] Run `npm run docs:build` and inspect generated pages and links; commit the working structure.
 
 ### Task 2: Visual identity and verification
 
 **Files:** `.vitepress/theme/index.ts`, `.vitepress/theme/custom.css`, `README.md`.
 
-- [ ] Add a focused custom theme with consistent typography, accent colors and visible focus states in light and dark modes.
-- [ ] Explain the local development and build commands in `README.md`.
-- [ ] Run the build, verify the generated pages, and inspect desktop/mobile light/dark rendering.
-- [ ] Check the working tree and commit the theme and instructions.
+- [x] Add a focused custom theme with consistent typography, accent colors and visible focus states in light and dark modes.
+- [x] Explain the local development and build commands in `README.md`.
+- [x] Run the build, verify the generated pages, and inspect desktop/mobile light/dark rendering.
+- [x] Check the working tree and commit the theme and instructions.
