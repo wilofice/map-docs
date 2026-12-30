@@ -13,4 +13,4 @@ npm test
 
 `test:browser` compile le frontend puis exerce connexion, workspace, carte, pipeline et diagramme dans Chromium contre le vrai serveur et une base temporaire. `npm test` inclut ce scénario et les tests navigateur à API simulée. Installer Chromium pour Playwright si nécessaire avec `npx playwright install chromium`.
 
-Avant de qualifier une version de « vérifiée fonctionnellement », parcourir aussi l'interface reliée à l'API réelle sur une installation neuve, redémarrer le serveur et contrôler la persistance. Vérifier séparément les médias, les imports/exports, les thèmes, le clavier, MCP et une restauration sur une autre machine. Les résultats détaillés et les lacunes sont tenus dans `docs/FUNCTIONAL_AUDIT.md` du dépôt de l'application.
+Avant de qualifier une version de « vérifiée fonctionnellement », parcourir aussi l'interface reliée à l'API réelle sur une installation neuve, redémarrer le serveur et contrôler la persistance. Vérifier séparément les médias, les imports/exports, les thèmes, le clavier, MCP et une restauration sur une autre machine. Les résultats détaillés et les lacunes figurent dans le [registre d'audit](AUDIT.md).
